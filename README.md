@@ -1,7 +1,7 @@
 <h1>👋 Hi, I'm Matt</h1>
 <h4>Developer | Student | Tech Competitor</h4>
 <h2>📚 About Me</h2>
-<p> Hi! I'm <b>Matthew Clarence Jompilla</b>, a 3rd-year Computer Science student from the Philippines 🇵🇭 </p>
+<p> Hi! I'm <b>Matthew Clarence Jompilla</b>, a 4th-Year Computer Science student from the Philippines 🇵🇭 </p>
 <p> 
 I'm currently growing as a developer, building projects while continuously learning and improving my skills. 
 I enjoy exploring new technologies and creating solutions that can contribute to meaningful improvements, 
